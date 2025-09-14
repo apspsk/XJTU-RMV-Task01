@@ -1,7 +1,0 @@
-[
-{
-  "directory": "/home/apollo/rm/task1/build",
-  "command": "/usr/bin/g++   -g -o CMakeFiles/hello.dir/task1.cpp.o -c /home/apollo/rm/task1/task1.cpp",
-  "file": "/home/apollo/rm/task1/task1.cpp"
-}
-]

@@ -1,3 +1,0 @@
-/home/apollo/rm/task1/build/CMakeFiles/hello.dir
-/home/apollo/rm/task1/build/CMakeFiles/edit_cache.dir
-/home/apollo/rm/task1/build/CMakeFiles/rebuild_cache.dir
