@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/hello.dir/task1.cpp.o -o hello 
